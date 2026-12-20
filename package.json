@@ -1,0 +1,12 @@
+{
+  "name": "assignment1-events",
+  "version": "1.0.0",
+  "description": "JSON API for Events (variant 5) using pure Node.js",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
