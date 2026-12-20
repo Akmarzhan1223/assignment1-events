@@ -1,0 +1,47 @@
+[
+  {
+    "id": "a1b2c3d4-1111-4aaa-8bbb-000000000001",
+    "title": "Astana Tech Meetup",
+    "city": "Astana",
+    "date": "2027-02-15",
+    "capacity": 120,
+    "createdAt": "2027-01-10T09:00:00.000Z",
+    "updatedAt": "2027-01-10T09:00:00.000Z"
+  },
+  {
+    "id": "a1b2c3d4-2222-4aaa-8bbb-000000000002",
+    "title": "Almaty Jazz Night",
+    "city": "Almaty",
+    "date": "2027-03-05",
+    "capacity": 80,
+    "createdAt": "2027-01-11T10:30:00.000Z",
+    "updatedAt": "2027-01-11T10:30:00.000Z"
+  },
+  {
+    "id": "a1b2c3d4-3333-4aaa-8bbb-000000000003",
+    "title": "Startup Pitch Day",
+    "city": "Astana",
+    "date": "2027-04-20",
+    "capacity": 200,
+    "createdAt": "2027-01-12T12:00:00.000Z",
+    "updatedAt": "2027-01-12T12:00:00.000Z"
+  },
+  {
+    "id": "a1b2c3d4-4444-4aaa-8bbb-000000000004",
+    "title": "Web Dev Workshop",
+    "city": "Shymkent",
+    "date": "2027-05-10",
+    "capacity": 40,
+    "createdAt": "2027-01-13T14:15:00.000Z",
+    "updatedAt": "2027-01-13T14:15:00.000Z"
+  },
+  {
+    "id": "a1b2c3d4-5555-4aaa-8bbb-000000000005",
+    "title": "AI Summit",
+    "city": "Almaty",
+    "date": "2027-06-01",
+    "capacity": 300,
+    "createdAt": "2027-01-14T16:45:00.000Z",
+    "updatedAt": "2027-01-14T16:45:00.000Z"
+  }
+]
