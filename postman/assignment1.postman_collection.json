@@ -1,0 +1,127 @@
+{
+  "info": {
+    "name": "Assignment1 Events",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "GET / (info)",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:3000/"
+      }
+    },
+    {
+      "name": "GET /api/events",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:3000/api/events"
+      }
+    },
+    {
+      "name": "GET /api/events?city=astana",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:3000/api/events?city=astana"
+      }
+    },
+    {
+      "name": "GET /api/events/:id",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:3000/api/events/a1b2c3d4-1111-4aaa-8bbb-000000000001"
+      }
+    },
+    {
+      "name": "POST /api/events",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"title\":\"Dev Conf\",\"city\":\"Astana\",\"date\":\"2027-07-01\",\"capacity\":150}"
+        },
+        "url": "http://localhost:3000/api/events"
+      }
+    },
+    {
+      "name": "PUT /api/events/:id",
+      "request": {
+        "method": "PUT",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"title\":\"Dev Conf 2\",\"city\":\"Almaty\",\"date\":\"2027-07-02\",\"capacity\":200}"
+        },
+        "url": "http://localhost:3000/api/events/a1b2c3d4-1111-4aaa-8bbb-000000000001"
+      }
+    },
+    {
+      "name": "PATCH /api/events/:id",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"capacity\":250}"
+        },
+        "url": "http://localhost:3000/api/events/a1b2c3d4-1111-4aaa-8bbb-000000000001"
+      }
+    },
+    {
+      "name": "DELETE /api/events/:id",
+      "request": {
+        "method": "DELETE",
+        "url": "http://localhost:3000/api/events/a1b2c3d4-1111-4aaa-8bbb-000000000001"
+      }
+    },
+    {
+      "name": "ERROR: Invalid JSON (400)",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{bad json"
+        },
+        "url": "http://localhost:3000/api/events"
+      }
+    },
+    {
+      "name": "ERROR: Validation failed (400)",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"title\":\"\",\"capacity\":-1}"
+        },
+        "url": "http://localhost:3000/api/events"
+      }
+    },
+    {
+      "name": "ERROR: Record not found (404)",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:3000/api/events/does-not-exist"
+      }
+    },
+    {
+      "name": "ERROR: Method not allowed (405)",
+      "request": {
+        "method": "DELETE",
+        "url": "http://localhost:3000/api/events"
+      }
+    }
+  ]
+}
